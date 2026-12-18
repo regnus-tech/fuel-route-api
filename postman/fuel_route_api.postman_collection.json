@@ -1,0 +1,518 @@
+{
+  "info": {
+    "name": "Fuel Route API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Cheapest fuel stops between two US locations. Open the Visualize tab on route requests for a map."
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Route: New York \u2192 Los Angeles (GET)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/?start=New York, NY&finish=Los Angeles, CA&geometry=geojson",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "New York, NY"
+            },
+            {
+              "key": "finish",
+              "value": "Los Angeles, CA"
+            },
+            {
+              "key": "geometry",
+              "value": "geojson"
+            }
+          ]
+        },
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"has fuel plan with positive total cost\", () => {",
+              "  pm.expect(body.fuel.total_cost).to.be.above(0);",
+              "  pm.expect(body.fuel.stops.length).to.be.above(0);",
+              "});",
+              "pm.test(\"total gallons = miles / 10 mpg\", () => {",
+              "  pm.expect(body.fuel.total_gallons).to.be.closeTo(body.route.distance_miles / 10, 0.5);",
+              "});",
+              "pm.test(\"no leg longer than the 500-mile range\", () => {",
+              "  const marks = [0, ...body.fuel.stops.map(s => s.route_mile), body.route.distance_miles];",
+              "  // each stop buys fuel for what comes next; consecutive stops must be within range",
+              "  for (let i = 1; i < marks.length; i++) pm.expect(marks[i] - marks[i - 1]).to.be.at.most(500);",
+              "});",
+              "pm.test(\"at most one routing API call\", () => pm.expect(body.meta.external_api_calls.routing).to.be.at.most(1));",
+              "",
+              "const template = `",
+              "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"/>",
+              "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"></script>",
+              "<div style=\"font:14px sans-serif;margin-bottom:6px\">",
+              "  <b>{{start}} \u2192 {{finish}}</b> \u00b7 {{miles}} mi \u00b7 <b>\\${{cost}}</b> fuel \u00b7 {{stops.length}} stops",
+              "</div>",
+              "<div id=\"map\" style=\"height:520px\"></div>",
+              "<script>",
+              "pm.getData((err, d) => {",
+              "  const map = L.map(\"map\");",
+              "  L.tileLayer(\"https://tile.openstreetmap.org/{z}/{x}/{y}.png\", {attribution: \"\u00a9 OpenStreetMap\"}).addTo(map);",
+              "  const line = L.geoJSON(d.geojson, {style: {color: \"#257de0\", weight: 5}}).addTo(map);",
+              "  map.fitBounds(line.getBounds());",
+              "  d.stops.forEach(s => L.circleMarker([s.lat, s.lon], {radius: 9, color: \"#fff\", weight: 2, fillColor: \"#f47230\", fillOpacity: 1})",
+              "    .addTo(map).bindPopup(\"<b>\" + s.stop_number + \". \" + s.name + \"</b><br>\" + s.city + \", \" + s.state +",
+              "      \"<br>$\" + s.price_per_gallon + \"/gal \u00b7 \" + s.gallons + \" gal \u00b7 $\" + s.cost));",
+              "});",
+              "</script>`;",
+              "pm.visualizer.set(template, {",
+              "  start: body.start.label, finish: body.finish.label, miles: body.route.distance_miles,",
+              "  cost: body.fuel.total_cost, stops: body.fuel.stops, geojson: body.route.geojson",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Route: Dallas \u2192 Chicago (POST)",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"Dallas, TX\",\n  \"finish\": \"Chicago, IL\",\n  \"geometry\": \"geojson\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"has fuel plan with positive total cost\", () => {",
+              "  pm.expect(body.fuel.total_cost).to.be.above(0);",
+              "  pm.expect(body.fuel.stops.length).to.be.above(0);",
+              "});",
+              "pm.test(\"total gallons = miles / 10 mpg\", () => {",
+              "  pm.expect(body.fuel.total_gallons).to.be.closeTo(body.route.distance_miles / 10, 0.5);",
+              "});",
+              "pm.test(\"no leg longer than the 500-mile range\", () => {",
+              "  const marks = [0, ...body.fuel.stops.map(s => s.route_mile), body.route.distance_miles];",
+              "  // each stop buys fuel for what comes next; consecutive stops must be within range",
+              "  for (let i = 1; i < marks.length; i++) pm.expect(marks[i] - marks[i - 1]).to.be.at.most(500);",
+              "});",
+              "pm.test(\"at most one routing API call\", () => pm.expect(body.meta.external_api_calls.routing).to.be.at.most(1));",
+              "",
+              "const template = `",
+              "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"/>",
+              "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"></script>",
+              "<div style=\"font:14px sans-serif;margin-bottom:6px\">",
+              "  <b>{{start}} \u2192 {{finish}}</b> \u00b7 {{miles}} mi \u00b7 <b>\\${{cost}}</b> fuel \u00b7 {{stops.length}} stops",
+              "</div>",
+              "<div id=\"map\" style=\"height:520px\"></div>",
+              "<script>",
+              "pm.getData((err, d) => {",
+              "  const map = L.map(\"map\");",
+              "  L.tileLayer(\"https://tile.openstreetmap.org/{z}/{x}/{y}.png\", {attribution: \"\u00a9 OpenStreetMap\"}).addTo(map);",
+              "  const line = L.geoJSON(d.geojson, {style: {color: \"#257de0\", weight: 5}}).addTo(map);",
+              "  map.fitBounds(line.getBounds());",
+              "  d.stops.forEach(s => L.circleMarker([s.lat, s.lon], {radius: 9, color: \"#fff\", weight: 2, fillColor: \"#f47230\", fillOpacity: 1})",
+              "    .addTo(map).bindPopup(\"<b>\" + s.stop_number + \". \" + s.name + \"</b><br>\" + s.city + \", \" + s.state +",
+              "      \"<br>$\" + s.price_per_gallon + \"/gal \u00b7 \" + s.gallons + \" gal \u00b7 $\" + s.cost));",
+              "});",
+              "</script>`;",
+              "pm.visualizer.set(template, {",
+              "  start: body.start.label, finish: body.finish.label, miles: body.route.distance_miles,",
+              "  cost: body.fuel.total_cost, stops: body.fuel.stops, geojson: body.route.geojson",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Route: Seattle \u2192 Miami (coast to coast)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/?start=Seattle, WA&finish=Miami, FL&geometry=geojson",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Seattle, WA"
+            },
+            {
+              "key": "finish",
+              "value": "Miami, FL"
+            },
+            {
+              "key": "geometry",
+              "value": "geojson"
+            }
+          ]
+        },
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"has fuel plan with positive total cost\", () => {",
+              "  pm.expect(body.fuel.total_cost).to.be.above(0);",
+              "  pm.expect(body.fuel.stops.length).to.be.above(0);",
+              "});",
+              "pm.test(\"total gallons = miles / 10 mpg\", () => {",
+              "  pm.expect(body.fuel.total_gallons).to.be.closeTo(body.route.distance_miles / 10, 0.5);",
+              "});",
+              "pm.test(\"no leg longer than the 500-mile range\", () => {",
+              "  const marks = [0, ...body.fuel.stops.map(s => s.route_mile), body.route.distance_miles];",
+              "  // each stop buys fuel for what comes next; consecutive stops must be within range",
+              "  for (let i = 1; i < marks.length; i++) pm.expect(marks[i] - marks[i - 1]).to.be.at.most(500);",
+              "});",
+              "pm.test(\"at most one routing API call\", () => pm.expect(body.meta.external_api_calls.routing).to.be.at.most(1));",
+              "",
+              "const template = `",
+              "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"/>",
+              "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"></script>",
+              "<div style=\"font:14px sans-serif;margin-bottom:6px\">",
+              "  <b>{{start}} \u2192 {{finish}}</b> \u00b7 {{miles}} mi \u00b7 <b>\\${{cost}}</b> fuel \u00b7 {{stops.length}} stops",
+              "</div>",
+              "<div id=\"map\" style=\"height:520px\"></div>",
+              "<script>",
+              "pm.getData((err, d) => {",
+              "  const map = L.map(\"map\");",
+              "  L.tileLayer(\"https://tile.openstreetmap.org/{z}/{x}/{y}.png\", {attribution: \"\u00a9 OpenStreetMap\"}).addTo(map);",
+              "  const line = L.geoJSON(d.geojson, {style: {color: \"#257de0\", weight: 5}}).addTo(map);",
+              "  map.fitBounds(line.getBounds());",
+              "  d.stops.forEach(s => L.circleMarker([s.lat, s.lon], {radius: 9, color: \"#fff\", weight: 2, fillColor: \"#f47230\", fillOpacity: 1})",
+              "    .addTo(map).bindPopup(\"<b>\" + s.stop_number + \". \" + s.name + \"</b><br>\" + s.city + \", \" + s.state +",
+              "      \"<br>$\" + s.price_per_gallon + \"/gal \u00b7 \" + s.gallons + \" gal \u00b7 $\" + s.cost));",
+              "});",
+              "</script>`;",
+              "pm.visualizer.set(template, {",
+              "  start: body.start.label, finish: body.finish.label, miles: body.route.distance_miles,",
+              "  cost: body.fuel.total_cost, stops: body.fuel.stops, geojson: body.route.geojson",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Route: coordinates input",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/?start=39.7392,-104.9903&finish=36.1699,-115.1398&geometry=geojson",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "39.7392,-104.9903"
+            },
+            {
+              "key": "finish",
+              "value": "36.1699,-115.1398"
+            },
+            {
+              "key": "geometry",
+              "value": "geojson"
+            }
+          ]
+        },
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"has fuel plan with positive total cost\", () => {",
+              "  pm.expect(body.fuel.total_cost).to.be.above(0);",
+              "  pm.expect(body.fuel.stops.length).to.be.above(0);",
+              "});",
+              "pm.test(\"total gallons = miles / 10 mpg\", () => {",
+              "  pm.expect(body.fuel.total_gallons).to.be.closeTo(body.route.distance_miles / 10, 0.5);",
+              "});",
+              "pm.test(\"no leg longer than the 500-mile range\", () => {",
+              "  const marks = [0, ...body.fuel.stops.map(s => s.route_mile), body.route.distance_miles];",
+              "  // each stop buys fuel for what comes next; consecutive stops must be within range",
+              "  for (let i = 1; i < marks.length; i++) pm.expect(marks[i] - marks[i - 1]).to.be.at.most(500);",
+              "});",
+              "pm.test(\"at most one routing API call\", () => pm.expect(body.meta.external_api_calls.routing).to.be.at.most(1));",
+              "",
+              "const template = `",
+              "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"/>",
+              "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"></script>",
+              "<div style=\"font:14px sans-serif;margin-bottom:6px\">",
+              "  <b>{{start}} \u2192 {{finish}}</b> \u00b7 {{miles}} mi \u00b7 <b>\\${{cost}}</b> fuel \u00b7 {{stops.length}} stops",
+              "</div>",
+              "<div id=\"map\" style=\"height:520px\"></div>",
+              "<script>",
+              "pm.getData((err, d) => {",
+              "  const map = L.map(\"map\");",
+              "  L.tileLayer(\"https://tile.openstreetmap.org/{z}/{x}/{y}.png\", {attribution: \"\u00a9 OpenStreetMap\"}).addTo(map);",
+              "  const line = L.geoJSON(d.geojson, {style: {color: \"#257de0\", weight: 5}}).addTo(map);",
+              "  map.fitBounds(line.getBounds());",
+              "  d.stops.forEach(s => L.circleMarker([s.lat, s.lon], {radius: 9, color: \"#fff\", weight: 2, fillColor: \"#f47230\", fillOpacity: 1})",
+              "    .addTo(map).bindPopup(\"<b>\" + s.stop_number + \". \" + s.name + \"</b><br>\" + s.city + \", \" + s.state +",
+              "      \"<br>$\" + s.price_per_gallon + \"/gal \u00b7 \" + s.gallons + \" gal \u00b7 $\" + s.cost));",
+              "});",
+              "</script>`;",
+              "pm.visualizer.set(template, {",
+              "  start: body.start.label, finish: body.finish.label, miles: body.route.distance_miles,",
+              "  cost: body.fuel.total_cost, stops: body.fuel.stops, geojson: body.route.geojson",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Route: short trip (< 500 mi)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/?start=Austin, TX&finish=Houston, TX&geometry=geojson",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Austin, TX"
+            },
+            {
+              "key": "finish",
+              "value": "Houston, TX"
+            },
+            {
+              "key": "geometry",
+              "value": "geojson"
+            }
+          ]
+        },
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test(\"has fuel plan with positive total cost\", () => {",
+              "  pm.expect(body.fuel.total_cost).to.be.above(0);",
+              "  pm.expect(body.fuel.stops.length).to.be.above(0);",
+              "});",
+              "pm.test(\"total gallons = miles / 10 mpg\", () => {",
+              "  pm.expect(body.fuel.total_gallons).to.be.closeTo(body.route.distance_miles / 10, 0.5);",
+              "});",
+              "pm.test(\"no leg longer than the 500-mile range\", () => {",
+              "  const marks = [0, ...body.fuel.stops.map(s => s.route_mile), body.route.distance_miles];",
+              "  // each stop buys fuel for what comes next; consecutive stops must be within range",
+              "  for (let i = 1; i < marks.length; i++) pm.expect(marks[i] - marks[i - 1]).to.be.at.most(500);",
+              "});",
+              "pm.test(\"at most one routing API call\", () => pm.expect(body.meta.external_api_calls.routing).to.be.at.most(1));",
+              "",
+              "const template = `",
+              "<link rel=\"stylesheet\" href=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.css\"/>",
+              "<script src=\"https://unpkg.com/leaflet@1.9.4/dist/leaflet.js\"></script>",
+              "<div style=\"font:14px sans-serif;margin-bottom:6px\">",
+              "  <b>{{start}} \u2192 {{finish}}</b> \u00b7 {{miles}} mi \u00b7 <b>\\${{cost}}</b> fuel \u00b7 {{stops.length}} stops",
+              "</div>",
+              "<div id=\"map\" style=\"height:520px\"></div>",
+              "<script>",
+              "pm.getData((err, d) => {",
+              "  const map = L.map(\"map\");",
+              "  L.tileLayer(\"https://tile.openstreetmap.org/{z}/{x}/{y}.png\", {attribution: \"\u00a9 OpenStreetMap\"}).addTo(map);",
+              "  const line = L.geoJSON(d.geojson, {style: {color: \"#257de0\", weight: 5}}).addTo(map);",
+              "  map.fitBounds(line.getBounds());",
+              "  d.stops.forEach(s => L.circleMarker([s.lat, s.lon], {radius: 9, color: \"#fff\", weight: 2, fillColor: \"#f47230\", fillOpacity: 1})",
+              "    .addTo(map).bindPopup(\"<b>\" + s.stop_number + \". \" + s.name + \"</b><br>\" + s.city + \", \" + s.state +",
+              "      \"<br>$\" + s.price_per_gallon + \"/gal \u00b7 \" + s.gallons + \" gal \u00b7 $\" + s.cost));",
+              "});",
+              "</script>`;",
+              "pm.visualizer.set(template, {",
+              "  start: body.start.label, finish: body.finish.label, miles: body.route.distance_miles,",
+              "  cost: body.fuel.total_cost, stops: body.fuel.stops, geojson: body.route.geojson",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "GeoJSON FeatureCollection",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/geojson/?start=Denver, CO&finish=Kansas City, MO",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            "geojson",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Denver, CO"
+            },
+            {
+              "key": "finish",
+              "value": "Kansas City, MO"
+            }
+          ]
+        },
+        "header": []
+      }
+    },
+    {
+      "name": "Error: location outside USA",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/?start=Paris, France&finish=Chicago, IL",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Paris, France"
+            },
+            {
+              "key": "finish",
+              "value": "Chicago, IL"
+            }
+          ]
+        },
+        "header": []
+      }
+    },
+    {
+      "name": "Error: missing finish",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/route/?start=Dallas, TX",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "route",
+            ""
+          ],
+          "query": [
+            {
+              "key": "start",
+              "value": "Dallas, TX"
+            }
+          ]
+        },
+        "header": []
+      }
+    },
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{base_url}}/api/v1/health/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "v1",
+            "health",
+            ""
+          ]
+        },
+        "header": []
+      }
+    }
+  ]
+}

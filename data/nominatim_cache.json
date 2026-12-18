@@ -1,0 +1,1524 @@
+{
+ "Alvada|OH": {
+  "label": "Alvada, Big Spring Township, Seneca County, Ohio, 44802, United States",
+  "lat": 41.0503322,
+  "lon": -83.4018693,
+  "state": "OH"
+ },
+ "Amite|LA": {
+  "label": "Amite City, Tangipahoa Parish, Louisiana, United States",
+  "lat": 30.7265747,
+  "lon": -90.5089815,
+  "state": "LA"
+ },
+ "Antioch|TN": {
+  "label": "Antioch, Nashville, Davidson County, Middle Tennessee, Tennessee, 37011, United States",
+  "lat": 36.0600602,
+  "lon": -86.6722192,
+  "state": "TN"
+ },
+ "Auburn|NH": {
+  "label": "Auburn, Rockingham County, New Hampshire, 03032, United States",
+  "lat": 43.0045289,
+  "lon": -71.348398,
+  "state": "NH"
+ },
+ "Baileyville|ME": {
+  "label": "Baileyville, Washington County, Maine, United States",
+  "lat": 45.1549515,
+  "lon": -67.4050134,
+  "state": "ME"
+ },
+ "Baker|FL": {
+  "label": "Baker County, Florida, United States",
+  "lat": 30.3143459,
+  "lon": -82.2847163,
+  "state": "FL"
+ },
+ "Barrington|NH": {
+  "label": "Barrington, Strafford County, New Hampshire, United States",
+  "lat": 43.223191,
+  "lon": -71.047211,
+  "state": "NH"
+ },
+ "Batesburg|SC": {
+  "label": "Batesburg, Batesburg-Leesville, Lexington County, South Carolina, 29060, United States",
+  "lat": 33.9079201,
+  "lon": -81.5473262,
+  "state": "SC"
+ },
+ "Belden|MS": {
+  "label": "Belden, Tupelo, Lee County, Mississippi, 38826, United States",
+  "lat": 34.3103831,
+  "lon": -88.7883888,
+  "state": "MS"
+ },
+ "Bensalem|PA": {
+  "label": "Bensalem Township, Bucks County, Pennsylvania, United States",
+  "lat": 40.1045549,
+  "lon": -74.951279,
+  "state": "PA"
+ },
+ "Berlin|MA": {
+  "label": "Berlin, Worcester County, Massachusetts, 01503, United States",
+  "lat": 42.3813665,
+  "lon": -71.6372642,
+  "state": "MA"
+ },
+ "Bethany|LA": {
+  "label": "Bethany, Caddo Parish, Louisiana, 71007, United States",
+  "lat": 32.3737683,
+  "lon": -94.0379649,
+  "state": "LA"
+ },
+ "Blakeslee|PA": {
+  "label": "Blakeslee, Tobyhanna Township, Monroe County, Pennsylvania, 18610, United States",
+  "lat": 41.0925133,
+  "lon": -75.5926681,
+  "state": "PA"
+ },
+ "Bois D Arc|MO": {
+  "label": "Bois D'Arc, Greene County, Missouri, United States",
+  "lat": 37.2564382,
+  "lon": -93.507696,
+  "state": "MO"
+ },
+ "Boise|ID": {
+  "label": "Boise, Ada County, Idaho, United States",
+  "lat": 43.6166163,
+  "lon": -116.200886,
+  "state": "ID"
+ },
+ "Bow|NH": {
+  "label": "Bow, Merrimack County, New Hampshire, 03304, United States",
+  "lat": 43.133061,
+  "lon": -71.549149,
+  "state": "NH"
+ },
+ "Boylston|MA": {
+  "label": "Boylston, Worcester County, Massachusetts, 01505, United States",
+  "lat": 42.353279,
+  "lon": -71.7343582,
+  "state": "MA"
+ },
+ "Branford|CT": {
+  "label": "Branford, South Central Connecticut Planning Region, Connecticut, 06405, United States",
+  "lat": 41.2797657,
+  "lon": -72.8148923,
+  "state": "CT"
+ },
+ "Breezewood|PA": {
+  "label": "Breezewood, East Providence Township, Bedford County, Pennsylvania, 15533, United States",
+  "lat": 39.9990119,
+  "lon": -78.2404221,
+  "state": "PA"
+ },
+ "Bridgewater|MA": {
+  "label": "Bridgewater, Plymouth County, Massachusetts, United States",
+  "lat": 41.9902206,
+  "lon": -70.9754432,
+  "state": "MA"
+ },
+ "Brogue|PA": {
+  "label": "Brogue, Chanceford Township, York County, Pennsylvania, 17309, United States",
+  "lat": 39.8723546,
+  "lon": -76.4846387,
+  "state": "PA"
+ },
+ "Bronx|NY": {
+  "label": "The Bronx, Bronx County, New York, United States",
+  "lat": 40.8466508,
+  "lon": -73.8785937,
+  "state": "NY"
+ },
+ "Brookpark|OH": {
+  "label": "Brookpark, 18010, Brookpark Road, Brook Park, Cuyahoga County, Ohio, 44070, United States",
+  "lat": 41.4197915,
+  "lon": -81.8238184,
+  "state": "OH"
+ },
+ "Brownville|ME": {
+  "label": "Brownville, Piscataquis County, Maine, 04414, United States",
+  "lat": 45.3499664,
+  "lon": -69.0513851,
+  "state": "ME"
+ },
+ "Canaan|ME": {
+  "label": "Canaan, Somerset County, Maine, 04924, United States",
+  "lat": 44.7630602,
+  "lon": -69.5596522,
+  "state": "ME"
+ },
+ "Canaan|NY": {
+  "label": "Town of Canaan, Columbia County, New York, United States",
+  "lat": 42.4118426,
+  "lon": -73.4496088,
+  "state": "NY"
+ },
+ "Candia|NH": {
+  "label": "Candia, Rockingham County, New Hampshire, 03034, United States",
+  "lat": 43.077916,
+  "lon": -71.277237,
+  "state": "NH"
+ },
+ "Candler|NC": {
+  "label": "Candler, Buncombe County, North Carolina, 28715, United States",
+  "lat": 35.5444359,
+  "lon": -82.6838032,
+  "state": "NC"
+ },
+ "Canon City|CO": {
+  "label": "Ca\u00f1on City, Fremont County, Colorado, 81212, United States",
+  "lat": 38.4422506,
+  "lon": -105.2348795,
+  "state": "CO"
+ },
+ "Canton|MI": {
+  "label": "Canton, West Saint Joseph Highway, Waverly, Delta Charter Township, Eaton County, Michigan, 48917, United States",
+  "lat": 42.7269261,
+  "lon": -84.6433146,
+  "state": "MI"
+ },
+ "Carson City|NV": {
+  "label": "Carson City, Nevada, United States",
+  "lat": 39.1663259,
+  "lon": -119.7670374,
+  "state": "NV"
+ },
+ "Casa Blanca|NM": {
+  "label": "Casa Blanca, Paraje, Cibola County, New Mexico, 87007, United States",
+  "lat": 35.046318,
+  "lon": -107.4713938,
+  "state": "NM"
+ },
+ "Casco|MI": {
+  "label": "Casco Township, Saint Clair County, Michigan, 48064, United States",
+  "lat": 42.7525317,
+  "lon": -82.6715845,
+  "state": "MI"
+ },
+ "Castle Creek|NY": {
+  "label": "Castle Creek, Town of Chenango, Broome County, New York, 13744, United States",
+  "lat": 42.2275753,
+  "lon": -75.918253,
+  "state": "NY"
+ },
+ "Castleton On Hudson|NY": {
+  "label": "Village of Castleton-on-Hudson, Town of Schodack, Rensselaer County, New York, United States",
+  "lat": 42.5308134,
+  "lon": -73.7553018,
+  "state": "NY"
+ },
+ "Cayuta|NY": {
+  "label": "Town of Cayuta, Schuyler County, New York, 14824, United States",
+  "lat": 42.2817412,
+  "lon": -76.6968945,
+  "state": "NY"
+ },
+ "Cedar Grove|TN": {
+  "label": "Cedar Grove, Wilson County, Middle Tennessee, Tennessee, United States",
+  "lat": 36.2517196,
+  "lon": -86.5277724,
+  "state": "TN"
+ },
+ "Champion|MI": {
+  "label": "Champion, Champion Township, Marquette County, Michigan, 49814, United States",
+  "lat": 46.5138246,
+  "lon": -87.9634679,
+  "state": "MI"
+ },
+ "Chappell Hill|TX": {
+  "label": "Chappell Hill, Washington County, Texas, 77426, United States",
+  "lat": 30.141529,
+  "lon": -96.2567185,
+  "state": "TX"
+ },
+ "Charlton|MA": {
+  "label": "Charlton, Worcester County, Massachusetts, United States",
+  "lat": 42.1340806,
+  "lon": -71.9698085,
+  "state": "MA"
+ },
+ "Cherry Hill|NJ": {
+  "label": "Cherry Hill Township, Camden County, New Jersey, United States",
+  "lat": 39.9348351,
+  "lon": -75.0307264,
+  "state": "NJ"
+ },
+ "Chesterfield|VA": {
+  "label": "Chesterfield County, Virginia, United States",
+  "lat": 37.3859982,
+  "lon": -77.578509,
+  "state": "VA"
+ },
+ "Clear Brook|VA": {
+  "label": "Clear Brook, Stephenson, Frederick County, Virginia, 22624, United States",
+  "lat": 39.2564912,
+  "lon": -78.096111,
+  "state": "VA"
+ },
+ "Clifton Park|NY": {
+  "label": "Town of Clifton Park, Saratoga County, New York, United States",
+  "lat": 42.8630374,
+  "lon": -73.7747623,
+  "state": "NY"
+ },
+ "Clines Corners|NM": {
+  "label": "Clines Corners, Torrance County, New Mexico, 87070, United States",
+  "lat": 35.0094982,
+  "lon": -105.66918,
+  "state": "NM"
+ },
+ "Colfax|NC": {
+  "label": "Colfax, Guilford County, North Carolina, 27235, United States",
+  "lat": 36.1126365,
+  "lon": -80.0144842,
+  "state": "NC"
+ },
+ "Colgate|WI": {
+  "label": "Colgate, Village of Lisbon, Waukesha County, Wisconsin, 53017, United States",
+  "lat": 43.1928301,
+  "lon": -88.2067737,
+  "state": "WI"
+ },
+ "Corinth|ME": {
+  "label": "Corinth, Penobscot County, Maine, 04427, United States",
+  "lat": 45.0037427,
+  "lon": -69.0234445,
+  "state": "ME"
+ },
+ "Crescent|PA": {
+  "label": "Crescent Park, Crescent, Crescent Drive, The Navy Yard, South Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19112, United States",
+  "lat": 39.8962492,
+  "lon": -75.175164,
+  "state": "PA"
+ },
+ "Cross Junction|VA": {
+  "label": "Cross Junction, Frederick County, Virginia, 22625, United States",
+  "lat": 39.3203785,
+  "lon": -78.2933382,
+  "state": "VA"
+ },
+ "Curtis Bay|MD": {
+  "label": "Curtis Bay, Baltimore, Maryland, United States",
+  "lat": 39.2252188,
+  "lon": -76.5900312,
+  "state": "MD"
+ },
+ "Darien|CT": {
+  "label": "Darien, Western Connecticut Planning Region, Connecticut, 06820, United States",
+  "lat": 41.0787079,
+  "lon": -73.4692873,
+  "state": "CT"
+ },
+ "De Forest|WI": null,
+ "De Witt|IA": {
+  "label": "DeWitt, De Witt Township, Clinton County, Iowa, United States",
+  "lat": 41.8242643,
+  "lon": -90.538127,
+  "state": "IA"
+ },
+ "Denmark|TN": {
+  "label": "Denmark, Madison County, West Tennessee, Tennessee, 38391, United States",
+  "lat": 35.5328546,
+  "lon": -89.003952,
+  "state": "TN"
+ },
+ "Derby|VT": {
+  "label": "Derby, Orleans County, Vermont, United States",
+  "lat": 44.9474125,
+  "lon": -72.1339323,
+  "state": "VT"
+ },
+ "Dewey|AZ": {
+  "label": "Dewey, Prescott Valley, Yavapai County, Arizona, 86329, United States",
+  "lat": 34.5297551,
+  "lon": -112.2421149,
+  "state": "AZ"
+ },
+ "Diamond|OH": {
+  "label": "Diamond, Palmyra Township, Portage County, Ohio, 44429, United States",
+  "lat": 41.0989463,
+  "lon": -81.022871,
+  "state": "OH"
+ },
+ "Doswell|VA": {
+  "label": "Doswell, Hanover County, Virginia, 23047, United States",
+  "lat": 37.8601402,
+  "lon": -77.4641492,
+  "state": "VA"
+ },
+ "Dover Foxcroft|ME": {
+  "label": "Dover-Foxcroft, Piscataquis County, Maine, 04426, United States",
+  "lat": 45.183489,
+  "lon": -69.2276,
+  "state": "ME"
+ },
+ "Drewryville|VA": {
+  "label": "Drewryville, Southampton County, Virginia, 23844, United States",
+  "lat": 36.7157055,
+  "lon": -77.3063603,
+  "state": "VA"
+ },
+ "Drums|PA": {
+  "label": "Drums, Butler Township, Luzerne County, Pennsylvania, 18247, United States",
+  "lat": 41.018139,
+  "lon": -75.9949252,
+  "state": "PA"
+ },
+ "Du Bois|PA": {
+  "label": "Thomas FitzSimons Junior High School, 2601, West Cumberland Street, North Philadelphia, Philadelphia, Philadelphia County, Pennsylvania, 19132, United States",
+  "lat": 39.9938139,
+  "lon": -75.1749158,
+  "state": "PA"
+ },
+ "Dumont|CO": {
+  "label": "Dumont, Clear Creek County, Colorado, 80436, United States",
+  "lat": 39.7646887,
+  "lon": -105.600337,
+  "state": "CO"
+ },
+ "Dundee|IL": {
+  "label": "Dundee (IL 25) & Barrington (IL 68), Dundee Avenue, East Dundee, Dundee Township, Kane County, Illinois, 60110, United States",
+  "lat": 42.1042468,
+  "lon": -88.2577793,
+  "state": "IL"
+ },
+ "East Brunswick|NJ": {
+  "label": "East Brunswick Township, Middlesex County, New Jersey, United States",
+  "lat": 40.4278841,
+  "lon": -74.415984,
+  "state": "NJ"
+ },
+ "East Granby|CT": {
+  "label": "East Granby, Capitol Planning Region, Connecticut, 06026, United States",
+  "lat": 41.9418011,
+  "lon": -72.7275015,
+  "state": "CT"
+ },
+ "East Lyme|CT": {
+  "label": "East Lyme, Southeastern Connecticut Planning Region, Connecticut, United States",
+  "lat": 41.3482141,
+  "lon": -72.2092951,
+  "state": "CT"
+ },
+ "East Windsor|CT": {
+  "label": "East Windsor, Capitol Planning Region, Connecticut, United States",
+  "lat": 41.9156394,
+  "lon": -72.6129917,
+  "state": "CT"
+ },
+ "Eastaboga|AL": {
+  "label": "Eastaboga, Calhoun County, Alabama, 36260, United States",
+  "lat": 33.6059367,
+  "lon": -86.0213587,
+  "state": "AL"
+ },
+ "Edison|NJ": {
+  "label": "Edison, Middlesex County, New Jersey, United States",
+  "lat": 40.5005351,
+  "lon": -74.3983939,
+  "state": "NJ"
+ },
+ "Edwards|IL": {
+  "label": "Edwards County, Illinois, United States",
+  "lat": 38.410254,
+  "lon": -88.0584362,
+  "state": "IL"
+ },
+ "Elizabethport|NJ": {
+  "label": "Elizabethport, Elizabeth, Union County, New Jersey, 07206, United States",
+  "lat": 40.6501031,
+  "lon": -74.1870888,
+  "state": "NJ"
+ },
+ "Ellabell|GA": {
+  "label": "Ellabell, Bryan County, Georgia, United States",
+  "lat": 32.1235368,
+  "lon": -81.4856673,
+  "state": "GA"
+ },
+ "Ellenwood|GA": {
+  "label": "Ellenwood, Clayton County, Georgia, 30273, United States",
+  "lat": 33.6101096,
+  "lon": -84.287978,
+  "state": "GA"
+ },
+ "Etters|PA": {
+  "label": "Etters Bridge, Green Lane Drive, Green Lane Farms, Fairview Township, York County, Pennsylvania, 17011, United States",
+  "lat": 40.2245912,
+  "lon": -76.8980809,
+  "state": "PA"
+ },
+ "Fackler|AL": {
+  "label": "Fackler, Jackson County, Alabama, United States",
+  "lat": 34.7925827,
+  "lon": -85.9099775,
+  "state": "AL"
+ },
+ "Fairfield|NJ": {
+  "label": "Fairfield, Essex County, New Jersey, 07004, United States",
+  "lat": 40.8837238,
+  "lon": -74.3068718,
+  "state": "NJ"
+ },
+ "Feasterville Trevose|PA": {
+  "label": "Feasterville-Trevose, Lower Southampton Township, Bucks County, Pennsylvania, United States",
+  "lat": 40.1514065,
+  "lon": -74.9886785,
+  "state": "PA"
+ },
+ "Ferrisburgh|VT": {
+  "label": "Ferrisburgh, Addison County, Vermont, United States",
+  "lat": 44.2057119,
+  "lon": -73.2462973,
+  "state": "VT"
+ },
+ "Fortson|GA": {
+  "label": "Fortson, Hampton, Henry County, Georgia, 30284, United States",
+  "lat": 33.3778914,
+  "lon": -84.2888119,
+  "state": "GA"
+ },
+ "Franksville|WI": {
+  "label": "Franksville, Caledonia, Racine County, Wisconsin, 53406, United States",
+  "lat": 42.7600188,
+  "lon": -87.9134133,
+  "state": "WI"
+ },
+ "Gansevoort|NY": {
+  "label": "Gansevoort, Town of Northumberland, Saratoga County, New York, 12831, United States",
+  "lat": 43.1962051,
+  "lon": -73.6513967,
+  "state": "NY"
+ },
+ "Gladstone|VA": {
+  "label": "Gladstone, Nelson County, Virginia, United States",
+  "lat": 37.5468094,
+  "lon": -78.8494619,
+  "state": "VA"
+ },
+ "Glendale|KY": {
+  "label": "Glendale, Hardin County, Kentucky, 42740, United States",
+  "lat": 37.6017278,
+  "lon": -85.9055189,
+  "state": "KY"
+ },
+ "Glenmont|NY": {
+  "label": "Glenmont, Bethlehem Center, Town of Bethlehem, Albany County, New York, 12077, United States",
+  "lat": 42.604802,
+  "lon": -73.7695658,
+  "state": "NY"
+ },
+ "Grassy Butte|ND": {
+  "label": "Grassy Butte, McKenzie County, North Dakota, 58634, United States",
+  "lat": 47.3952923,
+  "lon": -103.2490767,
+  "state": "ND"
+ },
+ "Greenland|NH": {
+  "label": "Greenland, Rockingham County, New Hampshire, 03840, United States",
+  "lat": 43.0361995,
+  "lon": -70.8328322,
+  "state": "NH"
+ },
+ "Greentown|PA": {
+  "label": "Greentown, Greene Township, Pike County, Pennsylvania, 18426, United States",
+  "lat": 41.321755,
+  "lon": -75.3054585,
+  "state": "PA"
+ },
+ "Grovertown|IN": {
+  "label": "Grovertown, Starke County, Indiana, United States",
+  "lat": 41.3750434,
+  "lon": -86.5047339,
+  "state": "IN"
+ },
+ "Gum Spring|VA": {
+  "label": "Gum Spring, Louisa County, Virginia, 23065, United States",
+  "lat": 37.7755262,
+  "lon": -77.8968114,
+  "state": "VA"
+ },
+ "Hamptonville|NC": {
+  "label": "Hamptonville, Yadkin County, North Carolina, 27020, United States",
+  "lat": 36.0984684,
+  "lon": -80.760345,
+  "state": "NC"
+ },
+ "Hankamer|TX": {
+  "label": "Hankamer, Chambers County, Texas, 77560, United States",
+  "lat": 29.8582755,
+  "lon": -94.6268618,
+  "state": "TX"
+ },
+ "Harpursville|NY": {
+  "label": "Harpursville, Town of Colesville, Broome County, New York, 13787, United States",
+  "lat": 42.1784124,
+  "lon": -75.6246298,
+  "state": "NY"
+ },
+ "Hartford|TN": {
+  "label": "Hartford, Cocke County, East Tennessee, Tennessee, 37753, United States",
+  "lat": 35.8167646,
+  "lon": -83.1432066,
+  "state": "TN"
+ },
+ "Heiskell|TN": {
+  "label": "Heiskell, Knox County, East Tennessee, Tennessee, 37849, United States",
+  "lat": 36.081816,
+  "lon": -84.0539821,
+  "state": "TN"
+ },
+ "Henrico|VA": {
+  "label": "Henrico County, Virginia, United States",
+  "lat": 37.5131191,
+  "lon": -77.3465081,
+  "state": "VA"
+ },
+ "Henrietta|NY": {
+  "label": "Town of Henrietta, Monroe County, New York, United States",
+  "lat": 43.0611781,
+  "lon": -77.6338983,
+  "state": "NY"
+ },
+ "Hogansburg|NY": {
+  "label": "Hogansburg, Town of Bombay, Franklin County, New York, 13655, United States",
+  "lat": 44.9739364,
+  "lon": -74.6632416,
+  "state": "NY"
+ },
+ "Holden|ME": {
+  "label": "Holden, Penobscot County, Maine, 04429, United States",
+  "lat": 44.7528499,
+  "lon": -68.6789218,
+  "state": "ME"
+ },
+ "Hope Hull|AL": {
+  "label": "Hope Hull, Montgomery County, Alabama, 36105, United States",
+  "lat": 32.2698632,
+  "lon": -86.3571916,
+  "state": "AL"
+ },
+ "Hot Springs National Park|AR": {
+  "label": "Hot Springs National Park, Hot Springs, Garland County, Arkansas, United States",
+  "lat": 34.5290712,
+  "lon": -93.0301402,
+  "state": "AR"
+ },
+ "Hunt Valley|MD": {
+  "label": "Hunt Valley, 98, Shawan Road, Hunt Valley, Cockeysville, Baltimore County, Maryland, 21030, United States",
+  "lat": 39.4962709,
+  "lon": -76.6542571,
+  "state": "MD"
+ },
+ "Hurricane Mills|TN": {
+  "label": "Hurricane Mills, Humphreys County, Middle Tennessee, Tennessee, 37078, United States",
+  "lat": 35.9711736,
+  "lon": -87.781969,
+  "state": "TN"
+ },
+ "Irvington|AL": {
+  "label": "Irvington, Mobile County Commission District 3, Mobile County, Alabama, 36568, United States",
+  "lat": 30.5068623,
+  "lon": -88.2338925,
+  "state": "AL"
+ },
+ "Irving|NY": {
+  "label": "Irving, Sunset Bay, Town of Hanover, Chautauqua County, New York, 14081, United States",
+  "lat": 42.5675589,
+  "lon": -79.1128169,
+  "state": "NY"
+ },
+ "Isom|KY": {
+  "label": "Isom, Letcher County, Kentucky, 41824, United States",
+  "lat": 37.1878764,
+  "lon": -82.8987718,
+  "state": "KY"
+ },
+ "Ivydale|WV": {
+  "label": "Ivydale, Charleston, Kanawha County, West Virginia, 25309, United States",
+  "lat": 38.310097,
+  "lon": -81.7045688,
+  "state": "WV"
+ },
+ "Jean|NV": {
+  "label": "Jean, Clark County, Nevada, 89026, United States",
+  "lat": 35.7788568,
+  "lon": -115.3243823,
+  "state": "NV"
+ },
+ "Joelton|TN": {
+  "label": "Joelton, Nashville, Davidson County, Middle Tennessee, Tennessee, 37080, United States",
+  "lat": 36.3131076,
+  "lon": -86.8652772,
+  "state": "TN"
+ },
+ "Johns Island|SC": {
+  "label": "Johns Island, Charleston County, South Carolina, 29455, United States",
+  "lat": 32.7024009,
+  "lon": -80.0481488,
+  "state": "SC"
+ },
+ "Johnson|KS": {
+  "label": "Johnson County, Kansas, United States",
+  "lat": 38.8837933,
+  "lon": -94.8389141,
+  "state": "KS"
+ },
+ "Johnston|RI": {
+  "label": "Johnston, Providence County, Rhode Island, 02919, United States",
+  "lat": 41.8310404,
+  "lon": -71.5412101,
+  "state": "RI"
+ },
+ "Kearneysville|WV": {
+  "label": "Kearneysville, Jefferson County, West Virginia, 25430, United States",
+  "lat": 39.3881556,
+  "lon": -77.8855516,
+  "state": "WV"
+ },
+ "Knoxville|AL": {
+  "label": "Knoxville, Oxford, Calhoun County, Alabama, United States",
+  "lat": 33.5917715,
+  "lon": -85.8971885,
+  "state": "AL"
+ },
+ "Kodak|TN": {
+  "label": "Kodak, Sevier County, East Tennessee, Tennessee, 37764, United States",
+  "lat": 35.9745323,
+  "lon": -83.6268396,
+  "state": "TN"
+ },
+ "La Fayette|NY": {
+  "label": "La Fayette Post Office, 2507, Route 11, Town of LaFayette, Onondaga County, New York, 13084, United States",
+  "lat": 42.8925794,
+  "lon": -76.1060197,
+  "state": "NY"
+ },
+ "La Place|LA": {
+  "label": "Southeastern Louisiana University, Ned McGehee Drive, University Place, Hammond, Tangipahoa Parish, Louisiana, 70402, United States",
+  "lat": 30.5182254,
+  "lon": -90.4688149,
+  "state": "LA"
+ },
+ "La Salle|IL": {
+  "label": "LaSalle, LaSalle County, Illinois, 61301, United States",
+  "lat": 41.3333679,
+  "lon": -89.0917497,
+  "state": "IL"
+ },
+ "Lake Ariel|PA": {
+  "label": "Lake Ariel, Lake Township, Wayne County, Pennsylvania, 18436, United States",
+  "lat": 41.4539745,
+  "lon": -75.382681,
+  "state": "PA"
+ },
+ "Lambsburg|VA": {
+  "label": "Lambsburg, Carroll County, Virginia, 24351, United States",
+  "lat": 36.5854078,
+  "lon": -80.7611817,
+  "state": "VA"
+ },
+ "Lancaster|MA": {
+  "label": "Lancaster, Worcester County, Massachusetts, United States",
+  "lat": 42.4431437,
+  "lon": -71.6852823,
+  "state": "MA"
+ },
+ "Lanexa|VA": {
+  "label": "Lanexa, New Kent County, Virginia, 23089, United States",
+  "lat": 37.4237573,
+  "lon": -76.9010753,
+  "state": "VA"
+ },
+ "Larsen|WI": {
+  "label": "Larsen, Town of Clayton, Winnebago County, Wisconsin, 54947, United States",
+  "lat": 44.1916501,
+  "lon": -88.623999,
+  "state": "WI"
+ },
+ "Lawrence|MS": {
+  "label": "Lawrence County, Mississippi, United States",
+  "lat": 31.5129753,
+  "lon": -90.1205396,
+  "state": "MS"
+ },
+ "Leesville|SC": {
+  "label": "Leesville, Batesburg-Leesville, Lexington County, South Carolina, 29060, United States",
+  "lat": 33.916532,
+  "lon": -81.5134368,
+  "state": "SC"
+ },
+ "Lenorah|TX": {
+  "label": "Lenorah, Martin County, Texas, 79749, United States",
+  "lat": 32.30456,
+  "lon": -101.8762483,
+  "state": "TX"
+ },
+ "Lewis|NY": {
+  "label": "Lewis County, New York, United States",
+  "lat": 43.7344277,
+  "lon": -75.440289,
+  "state": "NY"
+ },
+ "Lexington|KY": {
+  "label": "Lexington, Fayette County, Kentucky, United States",
+  "lat": 38.0464066,
+  "lon": -84.4970393,
+  "state": "KY"
+ },
+ "Liberty|ME": {
+  "label": "Liberty, Waldo County, Maine, 04949, United States",
+  "lat": 44.3927438,
+  "lon": -69.3074579,
+  "state": "ME"
+ },
+ "Linwood|NC": {
+  "label": "Linwood, Davidson County, North Carolina, United States",
+  "lat": 35.7506938,
+  "lon": -80.3178306,
+  "state": "NC"
+ },
+ "Livingston|NY": {
+  "label": "Livingston County, New York, United States",
+  "lat": 42.7360902,
+  "lon": -77.7781416,
+  "state": "NY"
+ },
+ "Longs|SC": {
+  "label": "Longs, Horry County, South Carolina, United States",
+  "lat": 33.9385274,
+  "lon": -78.7330522,
+  "state": "SC"
+ },
+ "Ludlow|MA": {
+  "label": "Ludlow, Hampden County, Massachusetts, 01056, United States",
+  "lat": 42.1589979,
+  "lon": -72.4803259,
+  "state": "MA"
+ },
+ "Macon|GA": {
+  "label": "Macon, Bibb County, Georgia, United States",
+  "lat": 32.8406946,
+  "lon": -83.6324022,
+  "state": "GA"
+ },
+ "Madison|CT": {
+  "label": "Madison, South Central Connecticut Planning Region, Connecticut, 06443, United States",
+  "lat": 41.2794282,
+  "lon": -72.5983151,
+  "state": "CT"
+ },
+ "Mahwah|NJ": {
+  "label": "Mahwah, Bergen County, New Jersey, United States",
+  "lat": 41.0887072,
+  "lon": -74.1437552,
+  "state": "NJ"
+ },
+ "Maxwell|TX": {
+  "label": "Maxwell, Caldwell County, Texas, 78656, United States",
+  "lat": 29.881897,
+  "lon": -97.7956423,
+  "state": "TX"
+ },
+ "Mc Alpin|FL": {
+  "label": "Mc Alpin Road, McAlpin, Suwannee County, Florida, 32062, United States",
+  "lat": 30.1396324,
+  "lon": -82.9440642,
+  "state": "FL"
+ },
+ "Mc Calla|AL": null,
+ "Mc Crory|AR": null,
+ "Mc Dermitt|NV": null,
+ "Mc Donald|TN": {
+  "label": "Mc Donald Drive, Glencliff, Nashville, Davidson County, Middle Tennessee, Tennessee, 37217, United States",
+  "lat": 36.1158842,
+  "lon": -86.7064336,
+  "state": "TN"
+ },
+ "Mc Graw|NY": {
+  "label": "Mc Graw Road, Town of Florida, Montgomery County, New York, 12010, United States",
+  "lat": 42.9303866,
+  "lon": -74.2555788,
+  "state": "NY"
+ },
+ "Mc Kees Rocks|PA": {
+  "label": "McKees Rocks, Allegheny County, Pennsylvania, United States",
+  "lat": 40.4656244,
+  "lon": -80.0656106,
+  "state": "PA"
+ },
+ "Mc Leansville|NC": {
+  "label": "Mc Leansville Road, Guilford County, North Carolina, 27214, United States",
+  "lat": 36.1784621,
+  "lon": -79.6780605,
+  "state": "NC"
+ },
+ "Mc Lean|IL": {
+  "label": "West Mc Lean Avenue, Logan Square, Chicago, Jefferson Township, Cook County, Illinois, 60647, United States",
+  "lat": 41.9181843,
+  "lon": -87.7184126,
+  "state": "IL"
+ },
+ "Medway|ME": {
+  "label": "Medway, Penobscot County, Maine, 04460, United States",
+  "lat": 45.6089427,
+  "lon": -68.5308623,
+  "state": "ME"
+ },
+ "Merrimack|NH": {
+  "label": "Merrimack County, New Hampshire, United States",
+  "lat": 43.3260376,
+  "lon": -71.6854725,
+  "state": "NH"
+ },
+ "Methuen|MA": {
+  "label": "Methuen, Essex County, Massachusetts, 01844, United States",
+  "lat": 42.7262016,
+  "lon": -71.1908924,
+  "state": "MA"
+ },
+ "Middlebury Center|PA": {
+  "label": "Middlebury Center, Middlebury Township, Tioga County, Pennsylvania, 16935, United States",
+  "lat": 41.8436841,
+  "lon": -77.2744202,
+  "state": "PA"
+ },
+ "Middlesboro|KY": {
+  "label": "Middlesboro, Bell County, Kentucky, United States",
+  "lat": 36.6072968,
+  "lon": -83.7143317,
+  "state": "KY"
+ },
+ "Middleton|MI": {
+  "label": "Middleton, Fulton Township, Gratiot County, Michigan, 48856, United States",
+  "lat": 43.1833659,
+  "lon": -84.7088895,
+  "state": "MI"
+ },
+ "Midland|GA": {
+  "label": "Midland, Columbus, Muscogee County, Georgia, 31820, United States",
+  "lat": 32.5748608,
+  "lon": -84.827152,
+  "state": "GA"
+ },
+ "Millbury|MA": {
+  "label": "Millbury, Worcester County, Massachusetts, 01527, United States",
+  "lat": 42.1913817,
+  "lon": -71.7603934,
+  "state": "MA"
+ },
+ "Milldale|CT": {
+  "label": "Milldale, Southington, Capitol Planning Region, Connecticut, 06467, United States",
+  "lat": 41.5661372,
+  "lon": -72.8999672,
+  "state": "CT"
+ },
+ "Millersville|MD": {
+  "label": "Millersville, Glen Burnie, Anne Arundel County, Maryland, 21054, United States",
+  "lat": 39.0595542,
+  "lon": -76.6480219,
+  "state": "MD"
+ },
+ "Milltown|MT": {
+  "label": "Milltown, Missoula County, Montana, 59851, United States",
+  "lat": 46.8712952,
+  "lon": -113.8817192,
+  "state": "MT"
+ },
+ "Mineral Wells|WV": {
+  "label": "Mineral Wells, Wood County, West Virginia, 26150, United States",
+  "lat": 39.1904082,
+  "lon": -81.5320773,
+  "state": "WV"
+ },
+ "Moapa|NV": {
+  "label": "Moapa, Clark County, Nevada, 89125, United States",
+  "lat": 36.75295,
+  "lon": -114.648614,
+  "state": "NV"
+ },
+ "Monroe Township|NJ": {
+  "label": "Monroe Township, Middlesex County, New Jersey, 08831, United States",
+  "lat": 40.335756,
+  "lon": -74.4334464,
+  "state": "NJ"
+ },
+ "Monroeton|PA": {
+  "label": "Monroeton, Monroe, Bradford County, Pennsylvania, 18832, United States",
+  "lat": 41.7125751,
+  "lon": -76.4746649,
+  "state": "PA"
+ },
+ "Montague|NJ": {
+  "label": "Montague Township, Sussex County, New Jersey, 07827, United States",
+  "lat": 41.3031498,
+  "lon": -74.7934993,
+  "state": "NJ"
+ },
+ "Montezuma|NY": {
+  "label": "Town of Montezuma, Cayuga County, New York, United States",
+  "lat": 43.010065,
+  "lon": -76.7032833,
+  "state": "NY"
+ },
+ "Mount Holly|NJ": {
+  "label": "Mount Holly Township, Burlington County, New Jersey, 08060, United States",
+  "lat": 39.9928898,
+  "lon": -74.7876624,
+  "state": "NJ"
+ },
+ "Mount Laurel|NJ": {
+  "label": "Mount Laurel Township, Burlington County, New Jersey, United States",
+  "lat": 39.934002,
+  "lon": -74.8909988,
+  "state": "NJ"
+ },
+ "Mount Nebo|WV": {
+  "label": "Mount Nebo, Preston County, West Virginia, United States",
+  "lat": 39.6023047,
+  "lon": -79.7078303,
+  "state": "WV"
+ },
+ "Nanty Glo|PA": {
+  "label": "Nanty-Glo, Cambria County, Pennsylvania, 15943, United States",
+  "lat": 40.471514,
+  "lon": -78.834566,
+  "state": "PA"
+ },
+ "Natick|MA": {
+  "label": "Natick, Middlesex County, Massachusetts, United States",
+  "lat": 42.2836393,
+  "lon": -71.346996,
+  "state": "MA"
+ },
+ "New Boston|MI": {
+  "label": "New Boston, Huron Charter Township, Wayne County, Michigan, 48111, United States",
+  "lat": 42.1625408,
+  "lon": -83.4029885,
+  "state": "MI"
+ },
+ "New Hampton|NY": {
+  "label": "New Hampton, Town of Wawayanda, Orange County, New York, 10558, United States",
+  "lat": 41.4098658,
+  "lon": -74.4117435,
+  "state": "NY"
+ },
+ "Newburg|MD": {
+  "label": "Newburg, Charles County, Maryland, 20664, United States",
+  "lat": 38.3773478,
+  "lon": -76.9533055,
+  "state": "MD"
+ },
+ "Newport|MI": {
+  "label": "Newport, Berlin Charter Township, Monroe County, Michigan, 48166, United States",
+  "lat": 42.0022672,
+  "lon": -83.3085419,
+  "state": "MI"
+ },
+ "Newton Lower Falls|MA": {
+  "label": "Newton Lower Falls, Newton, Middlesex County, Massachusetts, 02462, United States",
+  "lat": 42.3258005,
+  "lon": -71.2563409,
+  "state": "MA"
+ },
+ "North Bergen|NJ": {
+  "label": "North Bergen, Hudson County, New Jersey, United States",
+  "lat": 40.8042674,
+  "lon": -74.012084,
+  "state": "NJ"
+ },
+ "North Billerica|MA": {
+  "label": "North Billerica, Billerica, Middlesex County, Massachusetts, 01862, United States",
+  "lat": 42.5852621,
+  "lon": -71.2877645,
+  "state": "MA"
+ },
+ "North Brunswick|NJ": {
+  "label": "North Brunswick Township, Middlesex County, New Jersey, United States",
+  "lat": 40.4539249,
+  "lon": -74.476545,
+  "state": "NJ"
+ },
+ "North Jackson|OH": {
+  "label": "North Jackson, Jackson Township, Mahoning County, Ohio, 44451, United States",
+  "lat": 41.1001272,
+  "lon": -80.8571741,
+  "state": "OH"
+ },
+ "North Oxford|MA": {
+  "label": "North Oxford, Oxford, Worcester County, Massachusetts, 01537, United States",
+  "lat": 42.1500947,
+  "lon": -71.8684054,
+  "state": "MA"
+ },
+ "North Stonington|CT": {
+  "label": "North Stonington, Southeastern Connecticut Planning Region, Connecticut, 02873, United States",
+  "lat": 41.507724,
+  "lon": -71.8096909,
+  "state": "CT"
+ },
+ "Northwood|NH": {
+  "label": "Northwood, Rockingham County, New Hampshire, 03261, United States",
+  "lat": 43.194664,
+  "lon": -71.151581,
+  "state": "NH"
+ },
+ "Nottingham|MD": {
+  "label": "Nottingham, White Marsh, Baltimore County, Maryland, 21326, United States",
+  "lat": 39.3639964,
+  "lon": -76.4521842,
+  "state": "MD"
+ },
+ "Opa Locka|FL": {
+  "label": "Opa-locka, Miami-Dade County, Florida, 33054, United States",
+  "lat": 25.9023168,
+  "lon": -80.2503271,
+  "state": "FL"
+ },
+ "Orla|TX": {
+  "label": "Orla, Reeves County, Texas, 79770, United States",
+  "lat": 31.8250149,
+  "lon": -103.9090099,
+  "state": "TX"
+ },
+ "Ottawa Lake|MI": {
+  "label": "Ottawa Lake, Whiteford Township, Monroe County, Michigan, 49267, United States",
+  "lat": 41.7641517,
+  "lon": -83.7493869,
+  "state": "MI"
+ },
+ "Pecos|TX": {
+  "label": "Pecos County, Texas, United States",
+  "lat": 30.7857437,
+  "lon": -102.8065415,
+  "state": "TX"
+ },
+ "Pendleton|KY": {
+  "label": "Pendleton County, Kentucky, United States",
+  "lat": 38.6914606,
+  "lon": -84.3689142,
+  "state": "KY"
+ },
+ "Pennsauken|NJ": {
+  "label": "Pennsauken Township, Camden County, New Jersey, 08110, United States",
+  "lat": 39.9562238,
+  "lon": -75.0579502,
+  "state": "NJ"
+ },
+ "Pioneer|TN": {
+  "label": "Pioneer, Campbell County, East Tennessee, Tennessee, 37847, United States",
+  "lat": 36.4175798,
+  "lon": -84.3140995,
+  "state": "TN"
+ },
+ "Plainfield|CT": {
+  "label": "Plainfield, Northeastern Connecticut Planning Region, Connecticut, United States",
+  "lat": 41.6799374,
+  "lon": -71.9147282,
+  "state": "CT"
+ },
+ "Prairie Hill|TX": {
+  "label": "Prairie Hill, Limestone County, Texas, 76678, United States",
+  "lat": 31.6551661,
+  "lon": -96.7888794,
+  "state": "TX"
+ },
+ "Princeton|ME": {
+  "label": "Princeton, Washington County, Maine, United States",
+  "lat": 45.2246849,
+  "lon": -67.5758786,
+  "state": "ME"
+ },
+ "Providence Forge|VA": {
+  "label": "Providence Forge, New Kent County, Virginia, 23140, United States",
+  "lat": 37.4424264,
+  "lon": -77.0439583,
+  "state": "VA"
+ },
+ "Pryor|OK": {
+  "label": "Pryor Creek, Mayes County, Oklahoma, United States",
+  "lat": 36.3084275,
+  "lon": -95.3169136,
+  "state": "OK"
+ },
+ "Pueblo Of Acoma|NM": {
+  "label": "Pueblo of Acoma Historical Marker, Acoma Pueblo, Cibola County, New Mexico, United States",
+  "lat": 34.8960604,
+  "lon": -107.5819746,
+  "state": "NM"
+ },
+ "Queensbury|NY": {
+  "label": "Town of Queensbury, Warren County, New York, United States",
+  "lat": 43.3618532,
+  "lon": -73.6652451,
+  "state": "NY"
+ },
+ "Quinton|VA": {
+  "label": "Quinton, New Kent County, Virginia, 23124, United States",
+  "lat": 37.5327893,
+  "lon": -77.1154448,
+  "state": "VA"
+ },
+ "Rabun Gap|GA": {
+  "label": "Rabun Gap, Rabun County, Georgia, 30568, United States",
+  "lat": 34.9572143,
+  "lon": -83.3864536,
+  "state": "GA"
+ },
+ "Raphine|VA": {
+  "label": "Raphine, Rockbridge County, Virginia, 24472, United States",
+  "lat": 37.9373548,
+  "lon": -79.2328102,
+  "state": "VA"
+ },
+ "Redford|MI": {
+  "label": "Redford, Redford Township, Wayne County, Michigan, 48239, United States",
+  "lat": 42.3833698,
+  "lon": -83.2965971,
+  "state": "MI"
+ },
+ "Ridgedale|MO": {
+  "label": "Ridgedale, Taney County, Missouri, 65739, United States",
+  "lat": 36.5039535,
+  "lon": -93.2237919,
+  "state": "MO"
+ },
+ "Rising Fawn|GA": {
+  "label": "Rising Fawn, Dade County, Georgia, United States",
+  "lat": 34.7600791,
+  "lon": -85.531076,
+  "state": "GA"
+ },
+ "Roans Prairie|TX": {
+  "label": "Roans Prairie, Grimes County, Texas, 77875, United States",
+  "lat": 30.5836549,
+  "lon": -95.943324,
+  "state": "TX"
+ },
+ "Rockville|VA": {
+  "label": "Rockville, Hanover County, Virginia, 23146, United States",
+  "lat": 37.7259779,
+  "lon": -77.6783239,
+  "state": "VA"
+ },
+ "Rosedale|VA": {
+  "label": "Rosedale, Russell County, Virginia, 24280, United States",
+  "lat": 36.9592782,
+  "lon": -81.9312351,
+  "state": "VA"
+ },
+ "Round O|SC": {
+  "label": "Round O, Colleton County, South Carolina, 29474, United States",
+  "lat": 32.9371151,
+  "lon": -80.5409352,
+  "state": "SC"
+ },
+ "Ruther Glen|VA": {
+  "label": "Ruther Glen, Caroline County, Virginia, 22546, United States",
+  "lat": 37.9408753,
+  "lon": -77.4618647,
+  "state": "VA"
+ },
+ "S Coffeyville|OK": {
+  "label": "South Coffeyville, Nowata County, Oklahoma, United States",
+  "lat": 36.9945248,
+  "lon": -95.6202552,
+  "state": "OK"
+ },
+ "Saint Croix|IN": {
+  "label": "Saint Croix, Perry County, Indiana, 47576, United States",
+  "lat": 38.2239531,
+  "lon": -86.5863387,
+  "state": "IN"
+ },
+ "Saint Johns|FL": {
+  "label": "Saint Johns County, Florida, United States",
+  "lat": 29.9032284,
+  "lon": -81.4145468,
+  "state": "FL"
+ },
+ "Saint Thomas|PA": {
+  "label": "Saint Thomas, St. Thomas Township, Franklin County, Pennsylvania, 17252, United States",
+  "lat": 39.9175908,
+  "lon": -77.7977726,
+  "state": "PA"
+ },
+ "Sainte Genevieve|MO": {
+  "label": "Ste. Genevieve County, Missouri, United States",
+  "lat": 37.88958,
+  "lon": -90.1856637,
+  "state": "MO"
+ },
+ "Sangerfield|NY": {
+  "label": "Town of Sangerfield, Oneida County, New York, United States",
+  "lat": 42.9139589,
+  "lon": -75.3790591,
+  "state": "NY"
+ },
+ "Sault Sainte Marie|MI": {
+  "label": "Sault Ste. Marie, Chippewa County, Michigan, 49783, United States",
+  "lat": 46.4976734,
+  "lon": -84.3476583,
+  "state": "MI"
+ },
+ "Sawyer|MI": {
+  "label": "Sawyer, Chikaming Township, Berrien County, Michigan, 49125, United States",
+  "lat": 41.8853207,
+  "lon": -86.5894666,
+  "state": "MI"
+ },
+ "Scarborough|ME": {
+  "label": "Scarborough, Cumberland County, Maine, 04074, United States",
+  "lat": 43.5899737,
+  "lon": -70.3346065,
+  "state": "ME"
+ },
+ "Seekonk|MA": {
+  "label": "Seekonk, Bristol County, Massachusetts, United States",
+  "lat": 41.808434,
+  "lon": -71.3369973,
+  "state": "MA"
+ },
+ "Sherman|ME": {
+  "label": "Sherman, Aroostook County, Maine, 04776, United States",
+  "lat": 45.8727797,
+  "lon": -68.3866057,
+  "state": "ME"
+ },
+ "Shrewsbury|MA": {
+  "label": "Shrewsbury, Worcester County, Massachusetts, 01545, United States",
+  "lat": 42.2960187,
+  "lon": -71.71351,
+  "state": "MA"
+ },
+ "Skippers|VA": {
+  "label": "Skippers, Greensville County, Virginia, 23879, United States",
+  "lat": 36.6118169,
+  "lon": -77.5466463,
+  "state": "VA"
+ },
+ "Smiths Creek|MI": {
+  "label": "Smiths Creek, Saint Clair County, Michigan, United States",
+  "lat": 42.9139187,
+  "lon": -82.6038085,
+  "state": "MI"
+ },
+ "South Windsor|CT": {
+  "label": "South Windsor, Capitol Planning Region, Connecticut, 06074, United States",
+  "lat": 41.8352395,
+  "lon": -72.5562712,
+  "state": "CT"
+ },
+ "Sterling|ND": {
+  "label": "Sterling, Burleigh County, North Dakota, 58572, United States",
+  "lat": 46.813878,
+  "lon": -100.2915,
+  "state": "ND"
+ },
+ "Summerfield|FL": {
+  "label": "Summerfield, Marion County, Florida, 34492, United States",
+  "lat": 29.0085924,
+  "lon": -82.0348092,
+  "state": "FL"
+ },
+ "Supply|NC": {
+  "label": "Supply, Brunswick County, North Carolina, United States",
+  "lat": 34.0176717,
+  "lon": -78.267499,
+  "state": "NC"
+ },
+ "Sutton|MA": {
+  "label": "Sutton, Worcester County, Massachusetts, 01590, United States",
+  "lat": 42.1499283,
+  "lon": -71.7629658,
+  "state": "MA"
+ },
+ "Tafton|PA": {
+  "label": "Tafton, Palmyra Township, Pike County, Pennsylvania, 18464, United States",
+  "lat": 41.404534,
+  "lon": -75.1829535,
+  "state": "PA"
+ },
+ "Taylor|MO": {
+  "label": "Taylor, Marion County, Missouri, 63471, United States",
+  "lat": 39.9381011,
+  "lon": -91.5237663,
+  "state": "MO"
+ },
+ "Teays|WV": {
+  "label": "Teays, Hickory Hill, Teays Valley, Putnam County, West Virginia, 25526, United States",
+  "lat": 38.4417571,
+  "lon": -81.9529125,
+  "state": "WV"
+ },
+ "Tinnie|NM": {
+  "label": "Tinnie, Lincoln County, New Mexico, 88351, United States",
+  "lat": 33.3705561,
+  "lon": -105.2263673,
+  "state": "NM"
+ },
+ "Tollesboro|KY": {
+  "label": "Tollesboro, Lewis County, Kentucky, 41189, United States",
+  "lat": 38.5595201,
+  "lon": -83.5760258,
+  "state": "KY"
+ },
+ "Townsend|VA": {
+  "label": "Townsend, Northampton County, Virginia, 23443, United States",
+  "lat": 37.1849815,
+  "lon": -75.958473,
+  "state": "VA"
+ },
+ "Townville|SC": {
+  "label": "Townville, Anderson County, South Carolina, 29689, United States",
+  "lat": 34.5637137,
+  "lon": -82.8984775,
+  "state": "SC"
+ },
+ "Troy|VA": {
+  "label": "Troy, Fluvanna County, Virginia, 22974, United States",
+  "lat": 37.9509737,
+  "lon": -78.2463934,
+  "state": "VA"
+ },
+ "Union Grove|NC": {
+  "label": "Union Grove, Yadkin County, North Carolina, United States",
+  "lat": 36.2076375,
+  "lon": -80.6072838,
+  "state": "NC"
+ },
+ "Utica|IL": {
+  "label": "North Utica, LaSalle County, Illinois, 61373, United States",
+  "lat": 41.3405897,
+  "lon": -89.010081,
+  "state": "IL"
+ },
+ "Uxbridge|MA": {
+  "label": "Uxbridge, Worcester County, Massachusetts, United States",
+  "lat": 42.0768175,
+  "lon": -71.6298483,
+  "state": "MA"
+ },
+ "Waddy|KY": {
+  "label": "Waddy, Shelby County, Kentucky, 40076, United States",
+  "lat": 38.1370153,
+  "lon": -85.0743978,
+  "state": "KY"
+ },
+ "Wall|TX": {
+  "label": "Wall, Tom Green County, Texas, 76957, United States",
+  "lat": 31.3743455,
+  "lon": -100.30366,
+  "state": "TX"
+ },
+ "Warren|ME": {
+  "label": "Warren, Knox County, Maine, 04864, United States",
+  "lat": 44.12062,
+  "lon": -69.240646,
+  "state": "ME"
+ },
+ "Waterfall|PA": {
+  "label": "Waterfall, Taylor Township, Fulton County, Pennsylvania, United States",
+  "lat": 40.1275826,
+  "lon": -78.0627822,
+  "state": "PA"
+ },
+ "West Chesterfield|NH": {
+  "label": "West Chesterfield, Chesterfield, Cheshire County, New Hampshire, 03466, United States",
+  "lat": 42.9042482,
+  "lon": -72.5156447,
+  "state": "NH"
+ },
+ "West Coxsackie|NY": {
+  "label": "West Coxsackie, Village of Coxsackie, Town of Coxsackie, Greene County, New York, 12051, United States",
+  "lat": 42.3606399,
+  "lon": -73.8167921,
+  "state": "NY"
+ },
+ "West Greenwich|RI": {
+  "label": "West Greenwich, Kent County, Rhode Island, 02817, United States",
+  "lat": 41.6226185,
+  "lon": -71.6657892,
+  "state": "RI"
+ },
+ "West Helena|AR": {
+  "label": "West Helena, Helena-West Helena, Phillips County, Arkansas, 72390, United States",
+  "lat": 34.5440124,
+  "lon": -90.6426195,
+  "state": "AR"
+ },
+ "West Paris|ME": {
+  "label": "West Paris, Oxford County, Maine, 04289, United States",
+  "lat": 44.324339,
+  "lon": -70.574112,
+  "state": "ME"
+ },
+ "Westminster|MA": {
+  "label": "Westminster, Worcester County, Massachusetts, 01473, United States",
+  "lat": 42.5449024,
+  "lon": -71.9107903,
+  "state": "MA"
+ },
+ "Westover|MD": {
+  "label": "Westover, Somerset County, Maryland, 21890, United States",
+  "lat": 38.1240114,
+  "lon": -75.7063171,
+  "state": "MD"
+ },
+ "Whately|MA": {
+  "label": "Whately, Franklin County, Massachusetts, United States",
+  "lat": 42.4399249,
+  "lon": -72.6349083,
+  "state": "MA"
+ },
+ "Willington|CT": {
+  "label": "Willington, Capitol Planning Region, Connecticut, 06279, United States",
+  "lat": 41.8757947,
+  "lon": -72.2642761,
+  "state": "CT"
+ },
+ "Willow Beach|AZ": {
+  "label": "Willow Beach, Mohave County, Arizona, United States",
+  "lat": 35.8697801,
+  "lon": -114.6600654,
+  "state": "AZ"
+ },
+ "Winnabow|NC": {
+  "label": "Winnabow, Brunswick County, North Carolina, 28479, United States",
+  "lat": 34.1493374,
+  "lon": -78.0936046,
+  "state": "NC"
+ },
+ "Winston Salem|NC": {
+  "label": "Winston-Salem, Forsyth County, North Carolina, United States",
+  "lat": 36.0998131,
+  "lon": -80.2440518,
+  "state": "NC"
+ },
+ "Woodford|VA": {
+  "label": "Woodford, Caroline County, Virginia, 22580, United States",
+  "lat": 38.1131886,
+  "lon": -77.4088708,
+  "state": "VA"
+ },
+ "Wrentham|MA": {
+  "label": "Wrentham, Norfolk County, Massachusetts, 02093, United States",
+  "lat": 42.0667652,
+  "lon": -71.3281114,
+  "state": "MA"
+ },
+ "Wysox|PA": {
+  "label": "Wysox, Wysox Township, Bradford County, Pennsylvania, 18854, United States",
+  "lat": 41.7745124,
+  "lon": -76.399314,
+  "state": "PA"
+ },
+ "Youngstown|FL": {
+  "label": "Youngstown, Bay County, Florida, United States",
+  "lat": 30.3643628,
+  "lon": -85.4382568,
+  "state": "FL"
+ }
+}

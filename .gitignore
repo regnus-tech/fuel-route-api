@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+db.sqlite3
+.cache/
+data/raw/
+.env
+LOOM_NOTES.md
